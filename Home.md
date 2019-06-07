@@ -5,4 +5,4 @@
 Chrome でしか動作しません。
 
 ###　診断結果
-こちら
+[こちら](https://github.com/i-wanna-change-the-destiny/assessment/wiki/results)
